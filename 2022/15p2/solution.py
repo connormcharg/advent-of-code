@@ -9,3 +9,5 @@ taken.extend([(a[1][0], a[1][1]) for a in x])
 taken = set(taken)
 
 print(ranges)
+
+# walk outside each diamond to find the first empty one
